@@ -1,0 +1,14 @@
+{
+  "name": "onestop-reporting",
+  "description": "OneStop Reporting plugins for Claude Code",
+  "owner": {
+    "name": "OneStop Reporting"
+  },
+  "plugins": [
+    {
+      "name": "osr-report-designer",
+      "source": "./plugin",
+      "description": "Build and check OneStop ReportDesigner reports in a connected Excel workbook. Windows only."
+    }
+  ]
+}

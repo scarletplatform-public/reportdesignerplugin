@@ -1,0 +1,20 @@
+{
+  "name": "osr-report-designer",
+  "version": "0.19.0",
+  "description": "Build and check OneStop ReportDesigner reports in a connected Excel workbook. Windows only.",
+  "author": {
+    "name": "OneStop Reporting"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./codex.mcp.json",
+  "interface": {
+    "displayName": "OSR Report Designer",
+    "shortDescription": "Build OneStop reports in Excel",
+    "developerName": "OneStop Reporting",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png",
+    "brandColor": "#FB0A0A"
+  }
+}

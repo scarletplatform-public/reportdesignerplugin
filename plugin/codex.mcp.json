@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "osr-report-designer": {
+      "command": "OSR.ReportDesigner.Mcp.exe",
+      "env": {
+        "OSR_MCP_MINIMUM_VERSION": "5.3.31209.1448"
+      }
+    }
+  }
+}
